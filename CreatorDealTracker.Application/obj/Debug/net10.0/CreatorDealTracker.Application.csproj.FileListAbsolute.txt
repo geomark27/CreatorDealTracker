@@ -1,0 +1,15 @@
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/bin/Debug/net10.0/CreatorDealTracker.Application.deps.json
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/bin/Debug/net10.0/CreatorDealTracker.Application.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/bin/Debug/net10.0/CreatorDealTracker.Application.pdb
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/bin/Debug/net10.0/CreatorDealTracker.Domain.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/bin/Debug/net10.0/CreatorDealTracker.Domain.pdb
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.csproj.AssemblyReference.cache
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.AssemblyInfoInputs.cache
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.AssemblyInfo.cs
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.csproj.CoreCompileInputs.cache
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorD.CA7B1E11.Up2Date
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/refint/CreatorDealTracker.Application.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/CreatorDealTracker.Application.pdb
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Application/obj/Debug/net10.0/ref/CreatorDealTracker.Application.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "CreatorDealTracker.Application/1.0.0": {
+        "dependencies": {
+          "CreatorDealTracker.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CreatorDealTracker.Application.dll": {}
+        }
+      },
+      "CreatorDealTracker.Domain/1.0.0": {
+        "runtime": {
+          "CreatorDealTracker.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CreatorDealTracker.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CreatorDealTracker.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

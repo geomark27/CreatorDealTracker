@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CreatorDealTracker.API/CreatorDealTracker.API.csproj" />
+  <Project Path="CreatorDealTracker.Application/CreatorDealTracker.Application.csproj" />
+  <Project Path="CreatorDealTracker.Domain/CreatorDealTracker.Domain.csproj" />
+  <Project Path="CreatorDealTracker.Infrastructure/CreatorDealTracker.Infrastructure.csproj" />
+  <Project Path="CreatorDealTracker.Tests/CreatorDealTracker.Tests.csproj" />
+</Solution>

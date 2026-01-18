@@ -1,0 +1,6 @@
+@CreatorDealTracker.API_HostAddress = http://localhost:5093
+
+GET {{CreatorDealTracker.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

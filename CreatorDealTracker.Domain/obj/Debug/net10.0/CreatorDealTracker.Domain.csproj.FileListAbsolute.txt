@@ -1,0 +1,11 @@
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/bin/Debug/net10.0/CreatorDealTracker.Domain.deps.json
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/bin/Debug/net10.0/CreatorDealTracker.Domain.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/bin/Debug/net10.0/CreatorDealTracker.Domain.pdb
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.AssemblyInfoInputs.cache
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.AssemblyInfo.cs
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.csproj.CoreCompileInputs.cache
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/refint/CreatorDealTracker.Domain.dll
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/CreatorDealTracker.Domain.pdb
+/home/ironside/asp-net-core/CreatorDealTracker/CreatorDealTracker.Domain/obj/Debug/net10.0/ref/CreatorDealTracker.Domain.dll
